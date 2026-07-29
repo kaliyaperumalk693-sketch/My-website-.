@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Kaliyaperumal Portfolio</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.box{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+
+button{
+    background:blue;
+    color:white;
+    padding:12px 20px;
+    border:0;
+    border-radius:5px;
+}
+
+#skill{
+    display:none;
+    margin-top:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Kaliyaperumal</h1>
+<p>B.Sc IT Student</p>
+</header>
+
+
+<div class="box">
+<h2>About Me</h2>
+<p>
+I am learning Web Development.
+I can create websites using HTML, CSS, JavaScript and SQL.
+</p>
+</div>
+
+
+<div class="box">
+<h2>My Skills</h2>
+
+<button onclick="showSkill()">Show Skills</button>
+
+<p id="skill">
+HTML<br>
+CSS<br>
+JavaScript<br>
+SQL<br>
+Excel
+</p>
+
+</div>
+
+
+<div class="box">
+<h2>My Projects</h2>
+
+<ul>
+<li>Portfolio Website</li>
+<li>Online Book Store</li>
+<li>Student Management System</li>
+</ul>
+
+</div>
+
+
+<div class="box">
+<h2>Contact Me</h2>
+
+<p>Phone: 8148435040</p>
+
+<a href="tel:8148435040">
+<button>Call Now</button>
+</a>
+
+</div>
+
+
+<script>
+
+function showSkill(){
+document.getElementById("skill").style.display="block";
+}
+
+</script>
+
+</body>
+  </html>
